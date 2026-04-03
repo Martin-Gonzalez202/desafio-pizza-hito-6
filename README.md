@@ -18,3 +18,5 @@ If you are developing a production application, we recommend using TypeScript wi
 
 
 ***En el formulario de login considera como contraseña correcta : contraseñaCorrecta, para que aparesca la alerta de success
+
++++Se mantienen el arrglo de tres pizzas iniciales en el carrito
